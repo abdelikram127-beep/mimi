@@ -1,0 +1,6 @@
+{
+  "name": "Smart Beauty & Routine Planner",
+  "description": "An elegant, interactive bilingual (Arabic/English) organizer for beauty links, routines, hair/face care recipes, shopping lists, tasks, ideas, and AI-powered auto-classification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
